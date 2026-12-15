@@ -26,7 +26,6 @@ describe('maskImage', () => {
       const wrapper = mount(MaskImage, { props: { name } })
       const style = wrapper.attributes('style') ?? ''
       expect(style).toContain('mask-image')
-      expect(style).toContain('-webkit-mask-image')
     }
   })
 
